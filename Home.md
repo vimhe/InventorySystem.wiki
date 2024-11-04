@@ -37,6 +37,8 @@ Hovering over an item will display its information.
 ![image](https://github.com/user-attachments/assets/ce377437-3025-426c-b178-1e69781d00ac)
 ![image](https://github.com/user-attachments/assets/84276aa3-5564-4e8a-99db-2dbc337874c5)
 
+![image](https://github.com/user-attachments/assets/7b235034-f67c-44cb-a435-0a7b0be22ff0)
+
 * ResID: unique identifier
 * Item Type: has different types, they have different uses
 * Item Name: display name
