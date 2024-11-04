@@ -5,7 +5,7 @@
     https://github.com/vimhe/InventorySystem
 ## 1.2 Buy plugins
    After downloading the plugin, put AdvancedInventorySystem in the project plugins directory
-## 1.3 Open Unreal project, Activate plugins
+## 1.3 Open InventoryProject.uproject, wait rebuild, Activate plugins
 Open Edit -> Plugins, find AdvancedInventorySystem 
  
 ![image](https://github.com/user-attachments/assets/d80c90fc-0649-4bcc-8d06-2ab01a79671b)
