@@ -96,6 +96,48 @@ Press and hold the icon to drag.
 Drag from the left to the right to drag the player's backpack items into the treasure chest.
 Drag from the right to the left to drag the items in the treasure chest into the player's backpack.
 
+# 5、Call Method  
+
+## 5.1 C++:  
+ItemComponent.cpp : 
+AddItem : Add data to inventory
+ReduceItem: Reduce data from inventory
+GetAllItems: Get all inventory data
+
+![image](https://github.com/user-attachments/assets/1e3590c8-c174-4d6d-a56d-cf7b4e04ae77)
+
+`ACharacter* ActCharacter = GetCharacter();
+if (!IsValid(ActCharacter))
+{
+    return;
+}
+	
+UZItemComponent* ItemComponent = ActCharacter->GetComponentByClass<UZItemComponent>();
+if (ItemComponent == nullptr)
+{
+    return;
+}
+bool bResult = ItemComponent->AddItem(ItemData, CanPickNum);`
+
+UZSceneInteractComponent.cpp
+
+How to exchange items with treasure chests
+
+![image](https://github.com/user-attachments/assets/81002130-63f5-45dd-89cd-723c4da72f14)
+
+## 5.2 Blueprint:
+
+AddItem/ReduceItem/GetAllItems
+
+![微信截图_20241104082312](https://github.com/user-attachments/assets/bfd1af97-c730-4661-88b9-bac72b214bd9)
+
+How to exchange items with treasure chests
+
+![微信截图_20241104091543](https://github.com/user-attachments/assets/2b8bb884-0dc4-41b3-8e7f-5576d6cb7c19)
+
+
+
+
 
 
 
