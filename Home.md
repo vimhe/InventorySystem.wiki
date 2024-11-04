@@ -137,6 +137,9 @@ How to exchange items with treasure chests
 
 ![微信截图_20241104091543](https://github.com/user-attachments/assets/2b8bb884-0dc4-41b3-8e7f-5576d6cb7c19)
 
+videos:
+[youtube](https://youtu.be/FqF-ypL_vSE)
+
 
 
 
