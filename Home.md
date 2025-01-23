@@ -1,16 +1,22 @@
 # Welcome to the AdavancedInventorySystem wiki!
 
 # 1、How to run the sample project
+
+## UE5.2-5.5:
+
 ## 1.1 Download the following github project：
     https://github.com/vimhe/InventorySystem
 ## 1.2 Buy plugins
    After downloading the plugin, put AdvancedInventorySystem in the project plugins directory
 
-## 1.3 UE4.27-5.2 need add Axis Mappings 
+## UE4.27-5.1
+## 1.1 Buy plugins, add to project on fab library
+
+## 1.2 need add Axis Mappings 
 
 ![image](https://github.com/user-attachments/assets/96404c6b-3763-4a58-b704-827d6022559e)
 
-## 1.4 Open InventoryProject.uproject, wait rebuild, Activate plugins
+## 1.3 Open InventoryProject.uproject, wait rebuild, Activate plugins
 Open Edit -> Plugins, find AdvancedInventorySystem 
  
 ![image](https://github.com/user-attachments/assets/d80c90fc-0649-4bcc-8d06-2ab01a79671b)
@@ -18,7 +24,7 @@ Open Edit -> Plugins, find AdvancedInventorySystem
 ## 1.4 Run in editor
 
 ![image](https://github.com/user-attachments/assets/e4f2c096-4add-40dd-898f-adf10c2d3c46)
-
+## UE5.2-5.5:
 The one on the left is a treasure chest, which can hold multiple items, and the four on the right are single items.
 
 The item on the right will be automatically picked up when it approaches.
